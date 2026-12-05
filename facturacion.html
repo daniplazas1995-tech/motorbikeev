@@ -1,0 +1,63 @@
+<!-- Inserta esto dentro del tag <main> del dashboard.html -->
+<main class="container section">
+    <h4 style="font-weight: bold;">Generar Factura / Orden de Servicio</h4>
+
+    <div class="card-panel">
+        <form>
+            <div class="row">
+                <!-- Datos del Cliente y Moto -->
+                <div class="input-field col s12 m6">
+                    <i class="material-icons prefix">badge</i>
+                    <input id="cliente_cedula" type="text" class="validate">
+                    <label for="cliente_cedula">Cédula del Cliente</label>
+                </div>
+                <div class="input-field col s12 m6">
+                    <i class="material-icons prefix">motorcycle</i>
+                    <input id="placa_moto" type="text" class="validate">
+                    <label for="placa_moto">Placa de la Motocicleta</label>
+                </div>
+            </div>
+
+            <div class="row">
+                <div class="col s12">
+                    <h6 style="font-weight: bold; border-bottom: 1px solid #ccc; padding-bottom: 5px;">Detalle de
+                        Insumos y Mano de Obra</h6>
+                </div>
+                <div class="input-field col s12 m6">
+                    <select id="repuesto_select">
+                        <option value="" disabled selected>Selecciona un repuesto...</option>
+                        <option value="1">Aceite Motul 7100 10W40</option>
+                        <option value="2">Bujía NGK CR8E</option>
+                        <option value="3">Mano de Obra - Sincronización</option>
+                    </select>
+                    <label>Añadir Item</label>
+                </div>
+                <div class="input-field col s12 m2">
+                    <input id="cantidad" type="number" value="1" min="1">
+                    <label for="cantidad">Cantidad</label>
+                </div>
+                <div class="col s12 m4" style="margin-top: 20px;">
+                    <button class="btn waves-effect waves-light grey darken-3 w-100" type="button">Añadir a la
+                        lista</button>
+                </div>
+            </div>
+
+            <!-- Total y Envío -->
+            <div class="row" style="margin-top: 30px;">
+                <div class="col s12 right-align">
+                    <h5 style="color: var(--rojo-ferrari); font-weight: bold;">Total a Pagar: $ 0.00</h5>
+                    <button class="btn-large waves-effect waves-light btn-ferrari" type="submit">
+                        <i class="material-icons left">receipt</i> Generar Factura
+                    </button>
+                </div>
+            </div>
+        </form>
+    </div>
+</main>
+<script>
+    // Inicializar Selects de Materialize
+    document.addEventListener('DOMContentLoaded', function () {
+        var selects = document.querySelectorAll('select');
+        M.FormSelect.init(selects);
+    });
+</script>

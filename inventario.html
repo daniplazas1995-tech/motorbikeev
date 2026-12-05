@@ -1,0 +1,55 @@
+<!-- Inserta esto dentro del tag <main> del dashboard.html -->
+<main class="container section">
+    <div class="row" style="display: flex; align-items: center; justify-content: space-between;">
+        <h4 style="font-weight: bold;">Control de Inventario</h4>
+        <button class="btn waves-effect waves-light btn-ferrari"><i class="material-icons left">add</i>Nuevo
+            Repuesto</button>
+    </div>
+
+    <div class="card-panel">
+        <!-- Buscador -->
+        <div class="input-field">
+            <i class="material-icons prefix">search</i>
+            <input id="buscar_repuesto" type="text">
+            <label for="buscar_repuesto">Buscar por código o nombre...</label>
+        </div>
+
+        <!-- Tabla de Inventario -->
+        <table class="striped highlight responsive-table">
+            <thead>
+                <tr>
+                    <th>Código</th>
+                    <th>Descripción</th>
+                    <th>Categoría</th>
+                    <th>Stock Actual</th>
+                    <th>Precio Unidad</th>
+                    <th>Acciones</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>REP-001</td>
+                    <td>Aceite Motul 7100 10W40</td>
+                    <td>Lubricantes</td>
+                    <td><span class="new badge red" data-badge-caption="Bajo">5</span></td>
+                    <td>$ 45,000</td>
+                    <td>
+                        <a href="#!" class="blue-text"><i class="material-icons">edit</i></a>
+                        <a href="#!" class="red-text"><i class="material-icons">delete</i></a>
+                    </td>
+                </tr>
+                <tr>
+                    <td>REP-002</td>
+                    <td>Bujía NGK CR8E</td>
+                    <td>Eléctrico</td>
+                    <td>24</td>
+                    <td>$ 18,000</td>
+                    <td>
+                        <a href="#!" class="blue-text"><i class="material-icons">edit</i></a>
+                        <a href="#!" class="red-text"><i class="material-icons">delete</i></a>
+                    </td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+</main>

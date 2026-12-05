@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MOTORBIKESERVICES - Inicio</title>
+
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/materialize/1.0.0/css/materialize.min.css">
+
+    <style>
+        :root {
+            --rojo-ferrari: #FF2800;
+            --negro-taller: #111111;
+        }
+
+        nav,
+        .page-footer {
+            background-color: var(--negro-taller) !important;
+        }
+
+        .brand-logo span {
+            color: var(--rojo-ferrari);
+            font-weight: bold;
+        }
+
+        .btn-ferrari {
+            background-color: var(--rojo-ferrari) !important;
+            color: white !important;
+        }
+
+        .btn-ferrari:hover {
+            background-color: #cc2000 !important;
+        }
+
+        .hero-section {
+            background: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)), url('https://images.unsplash.com/photo-1558981806-ec527fa84c39?q=80&w=1000') center/cover;
+            height: 60vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            text-align: center;
+        }
+    </style>
+</head>
+
+<body>
+
+
+    <nav>
+        <div class="nav-wrapper container">
+            <a href="index.html" class="brand-logo">MOTORBIKE<span>SERVICES</span></a>
+            <a href="#" data-target="mobile-demo" class="sidenav-trigger"><i class="material-icons">menu</i></a>
+            <ul class="right hide-on-med-and-down">
+                <li class="active"><a href="index.html">Inicio</a></li>
+                <li><a href="informacion.html">Servicios</a></li>
+                <li><a href="registro.html">Registro</a></li>
+                <li><a href="login.html" class="waves-effect waves-light btn btn-ferrari">Login</a></li>
+            </ul>
+        </div>
+    </nav>
+
+
+    <ul class="sidenav" id="mobile-demo">
+        <li class="active"><a href="index.html">Inicio</a></li>
+        <li><a href="informacion.html">Servicios</a></li>
+        <li><a href="registro.html">Registro</a></li>
+        <li><a href="login.html">Login</a></li>
+    </ul>
+
+
+    <div class="hero-section">
+        <div class="container">
+            <h1 style="font-weight: bold;">Pasión por las Dos Ruedas</h1>
+            <p class="flow-text">El software de gestión definitivo para mantener tu moto en su mejor rendimiento.</p>
+            <a href="registro.html" class="btn-large waves-effect waves-light btn-ferrari"><i
+                    class="material-icons right">motorcycle</i>Registrarse Ahora</a>
+        </div>
+    </div>
+
+    <div class="container section">
+        <div class="row">
+            <div class="col s12 m3 center-align">
+                <i class="material-icons large red-text text-accent-4">build</i>
+                <h5>Órdenes de Trabajo</h5>
+                <p>Gestiona recepciones y asignación de mecánicos digitalmente.</p>
+            </div>
+            <div class="col s12 m3 center-align">
+                <i class="material-icons large red-text text-accent-4">inventory_2</i>
+                <h5>Inventario</h5>
+                <p>Control exacto de repuestos, aceites y accesorios en stock.</p>
+            </div>
+            <div class="col s12 m3 center-align">
+                <i class="material-icons large red-text text-accent-4">receipt</i>
+                <h5>Facturación</h5>
+                <p>Genera cuentas de cobro detalladas integrando mano de obra e insumos.</p>
+            </div>
+            <div class="col s12 m3 center-align">
+                <i class="material-icons large red-text text-accent-4">analytics</i>
+                <h5>Auditoría</h5>
+                <p>Informes de ingresos y rendimiento total del taller de motos.</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Pie de página -->
+    <footer class="page-footer">
+        <div class="footer-copyright">
+            <div class="container center-align">
+                © 2026 MOTORBIKESERVICES - Gestión de Talleres
+                Creado por Daniel Plazas
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts de Materialize -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/materialize/1.0.0/js/materialize.min.js"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', function () {
+            var elems = document.querySelectorAll('.sidenav');
+            M.Sidenav.init(elems);
+        });
+    </script>
+</body>
+
+</html>

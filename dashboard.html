@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Motorbike - Panel de Control</title>
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/materialize/1.0.0/css/materialize.min.css">
+    <style>
+        :root {
+            --rojo-ferrari: #FF2800;
+            --negro-taller: #111111;
+        }
+
+        body {
+            display: flex;
+            min-height: 100vh;
+            flex-direction: column;
+            background-color: #f4f6f8;
+        }
+
+        header,
+        main,
+        footer {
+            padding-left: 300px;
+        }
+
+        @media only screen and (max-width : 992px) {
+
+            header,
+            main,
+            footer {
+                padding-left: 0;
+            }
+        }
+
+        nav {
+            background-color: var(--negro-taller) !important;
+        }
+
+        .sidenav-fixed {
+            background-color: white;
+        }
+
+        .brand-logo span {
+            color: var(--rojo-ferrari);
+            font-weight: bold;
+        }
+
+        .sidenav li.active {
+            background-color: rgba(255, 40, 0, 0.1);
+            border-left: 4px solid var(--rojo-ferrari);
+        }
+
+        .sidenav li.active a {
+            color: var(--rojo-ferrari);
+        }
+
+        .btn-ferrari {
+            background-color: var(--rojo-ferrari) !important;
+            color: white;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Menú Superior -->
+    <header>
+        <nav>
+            <div class="nav-wrapper">
+                <a href="#" data-target="slide-out" class="sidenav-trigger"><i class="material-icons">menu</i></a>
+                <ul class="right">
+                    <li><a href="#"><i class="material-icons">notifications</i></a></li>
+                    <li><a href="login.html"><i class="material-icons left">exit_to_app</i>Salir</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Menú Lateral Izquierdo (Sidebar) -->
+    <ul id="slide-out" class="sidenav sidenav-fixed z-depth-2">
+        <li>
+            <div class="user-view">
+                <div class="background" style="background-color: var(--negro-taller);"></div>
+                <a href="#user"><i class="material-icons large white-text">build</i></a>
+                <a href="#name"><span class="white-text name"
+                        style="font-weight: bold; font-size: 1.2rem;">MOTORBIKE</span></a>
+                <a href="#email"><span class="white-text email">Admin Taller</span></a>
+            </div>
+        </li>
+        <li class="active"><a href="dashboard.html"><i class="material-icons">dashboard</i>Resumen</a></li>
+        <li><a href="registro_moto.html"><i class="material-icons">motorcycle</i>Recepción de Motos</a></li>
+        <li><a href="inventario.html"><i class="material-icons">inventory</i>Inventario y Repuestos</a></li>
+        <li><a href="facturacion.html"><i class="material-icons">receipt</i>Facturación</a></li>
+        <li><a href="auditoria.html"><i class="material-icons">analytics</i>Informes / Auditoría</a></li>
+    </ul>
+
+    <!-- Contenido Principal -->
+    <main class="container section">
+        <h4 style="font-weight: bold; color: var(--negro-taller);">Resumen de Operaciones</h4>
+
+        <div class="row">
+            <!-- Tarjetas de Indicadores -->
+            <div class="col s12 m4">
+                <div class="card-panel center-align">
+                    <i class="material-icons medium red-text text-accent-4">build</i>
+                    <h5 style="margin: 10px 0;">12</h5>
+                    <span class="grey-text">Motos en Proceso</span>
+                </div>
+            </div>
+            <div class="col s12 m4">
+                <div class="card-panel center-align">
+                    <i class="material-icons medium red-text text-accent-4">inventory_2</i>
+                    <h5 style="margin: 10px 0;">45</h5>
+                    <span class="grey-text">Repuestos Bajo Stock</span>
+                </div>
+            </div>
+            <div class="col s12 m4">
+                <div class="card-panel center-align">
+                    <i class="material-icons medium red-text text-accent-4">attach_money</i>
+                    <h5 style="margin: 10px 0;">8</h5>
+                    <span class="grey-text">Facturas Hoy</span>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/materialize/1.0.0/js/materialize.min.js"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', function () {
+            var elems = document.querySelectorAll('.sidenav');
+            M.Sidenav.init(elems);
+        });
+    </script>
+</body>
+
+</html>
